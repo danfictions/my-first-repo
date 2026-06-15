@@ -2,6 +2,6 @@
 
 A place to learn how pull requests work.
 
-## Abot this project
+## About this project
 
-This is a practise repo for learning git and GitHub.
+This is a practice repo for learning git and GitHub.
